@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Google Drive shortcuts
+*.link.html
+
+# LibreOffice temporary lock files
+.~lock.*
+
+# Raw datasets
+data/raw/
+
+# Working reference materials
+carryover_files/
+
+# Spyder project settings
+.spyproject/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
