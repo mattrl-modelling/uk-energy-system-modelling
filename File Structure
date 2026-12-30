@@ -1,0 +1,15 @@
+energy-system-modelling/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── modules/
+│   ├── demand_forecasting/
+│   ├── heat_pump_electrification/
+│   ├── energy_optimisation/
+│   ├── gas_transition/
+│   └── futuregrid_evidence/
+├── outputs/
+├── tests/
+├── assumptions.csv
+├── requirements.txt
+└── README.md
